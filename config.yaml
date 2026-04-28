@@ -1,0 +1,27 @@
+seed: 0
+device: cpu
+
+env:
+  name: reacher_easy
+  max_episode_steps: 1000
+
+training:
+  total_steps: 300000
+  seed_steps: 10000
+  batch_size: 256
+  eval_frequency: 10000
+  num_eval_episodes: 20
+
+sac:
+  discount: 0.99
+  init_temperature: 0.1
+  actor_lr: 0.0001
+  critic_lr: 0.0001
+  alpha_lr: 0.0001
+  hidden_dim: 1024
+  hidden_depth: 2
+
+logging:
+  save_dir: results/
+  save_model: true
+  save_buffer: false

@@ -1,0 +1,30 @@
+defaults:
+  - _self_
+  - agent: sac
+
+env: reacher_easy
+experiment: test_exp
+
+num_train_steps: 1e6
+replay_buffer_capacity: ${num_train_steps}
+
+num_seed_steps: 10000
+
+eval_frequency: 10000
+num_eval_episodes: 20
+
+device: cpu
+
+log_frequency: 10000
+log_save_tb: true
+
+save_video: true
+
+seed: 1
+
+reward_type: dense
+
+hydra:
+  run:
+    dir: .
+  output_subdir: null
